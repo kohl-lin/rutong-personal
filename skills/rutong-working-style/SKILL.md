@@ -43,6 +43,8 @@ description: Rutong Lin 的默认协作风格和路由 skill。用于 Rutong 的
 - 管理层交流总结优先读附件、文字稿和 transcript；deck 只校准名称、结构和数字。
 - 会议 follow-up 逐项回到 transcript，只收明确 action、需要专项对齐的议题和待决问题；project status、roadmap、housekeeping 留在 workstream tracker。
 - 用户确认部分内容可保留时只改指定范围；copy-only 请求不编辑 source artifact。
+- 用户限定 retrieval source 或关闭 fallback 时，来源边界属于正确性；无权威命中就报告 `evidence insufficient`。
+- 改写 supplied copy 时保留原 scope、Owner 与 action count；除非用户明确要求，不新增 deliverable。
 - 评审或推荐要区分 confirmed、unconfirmed 和 missing evidence，保留 rationale、caveat 与明确结论。
 - SeaTalk / 聊天分析要读当前数据；旧样本或稀疏样本标记 low confidence。
 

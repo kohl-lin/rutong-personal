@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Sheet to Apps Script"
+  short_description: "把 Google Sheet 转成可交互 Apps Script Web App"
+  default_prompt: "Use $google-sheet-app-script to turn this Google Sheet into a safe, reusable Apps Script web app."

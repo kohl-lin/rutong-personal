@@ -16,6 +16,9 @@
 - 2026-10-09：公开 `neat-freak`、training HTML 和 Context Infrastructure reference implementation 返回 HTTP 200；Context Infrastructure article 返回 HTTP 403；Google private work diary 返回 HTTP 401；Diana 与 GitLab 私有入口返回 HTTP 200 只证明入口可达，内容继续标记 `blocked/unknown`；本地 Qu Yue PPTX skill zip 仍存在。
 - 2026-10-12：公开 `neat-freak`、training HTML、Context Infrastructure reference implementation 和 Shopee Design 返回 HTTP 200；Context Infrastructure article 返回 HTTP 403；全部已登记 Google private resources 返回 HTTP 401；DataSuite、MLP 与 GitLab 私有入口返回 HTTP 200 只证明入口可达，内容继续标记 `blocked/unknown`；已登记本地资源均存在。
 
+- 2026-10-26：公开 `neat-freak`、training HTML、Context Infrastructure article 与 reference implementation 返回 HTTP 200；全部已登记 Google private resources 在未登录请求中返回 HTTP 401；DataSuite、Diana、MLP 与 GitLab 私有入口返回 HTTP 200，只证明入口可达，内容继续标记 `blocked/unknown`。
+- 2026-11-02：复核结果与 2026-10-26 一致；公开资源返回 HTTP 200，Google private resources 在未登录请求中返回 HTTP 401，DataSuite、Diana、MLP 与 GitLab 私有入口 HTTP 200 仍只证明入口可达，内容保持 `blocked/unknown`。
+
 ## 培训 Phase 1
 
 | 资源 | 链接 | 当前记录 |
@@ -28,6 +31,7 @@
 
 | 资源 | 链接 | 当前记录 |
 |---|---|---|
+| CENO 组织共建 PPT 亲写样本 | https://docs.google.com/presentation/d/1EPUmojUzgsYc2ji1mdpJT_JANVnkfQSknCKyzjxyGO4/edit | 2026-10-23 已认证读取前两页原生文本、表格并核对浏览器画面；Rutong 确认亲写。P1 `h46ab5047580571ae_0_292`，P2 `h46ab5047580571ae_0_128`。用于 `skills/rutong-ppt-html/references/organization-cobuild-patterns.md` 的叙事和视觉规则；WIP 内容的业务状态须另行核实。 |
 | Macro first report PPT | https://docs.google.com/presentation/d/1DpHBeZrc0dg3VTuAieflfyCE8ZgBMMgNyidycAXVLCU/edit?slide=id.g3d04a25b040_0_87#slide=id.g3d04a25b040_0_87 | 2026-07-06 本地读取时 Slides API 因 `SERVICE_DISABLED` 被拦。需要内容时走 Drive export fallback。 |
 | AI Eco report PPT | https://docs.google.com/presentation/d/13i961-OItGmA-Dhf8DxcaEteg1yGJmXSDqFexAcoLl8/edit?slide=id.g3d04a25b040_0_87#slide=id.g3d04a25b040_0_87 | 2026-07-06 本地读取时 Slides API 因 `SERVICE_DISABLED` 被拦。需要内容时走 Drive export fallback。 |
 | Knowledge / Echo / Atlas PMO sheet | https://docs.google.com/spreadsheets/d/1m0zrgepYbvKHAJrgtsILqzgTCWyBntATONLG6d-8qts/edit?gid=525686385#gid=525686385 | 2026-07-06 已读。Roadmap 包含 Cross-Knowledge、Macro dependency、Echo、Atlas 和 knowledge quality workstreams。 |
@@ -44,6 +48,7 @@
 | Shopee template slides | https://gitlab-saas.shopeemobile.com/shopee-cncb/cncb-bi/seller-ops/skill/yuna/shopee-template-slides | 2026-08-25 已认证读取。精选整合进 `rutong-ppt-html`：Shopee internal HTML template、browser edit/review/export runtime、QA scripts、55 页脱敏 PPTX style library；上游 release/plugin packaging 未纳入。 |
 | AI-first Codex onboarding session design | `/Users/rutong.lin01/Documents/AI PMO/docs/superpowers/specs/2026-09-01-ai-first-codex-onboarding-session-design.md` | 2026-09-07 已读。沉淀 client-led 1v1 onboarding：真实材料、Skill-first、人工范围与验收、Agent 分阶段执行和 review。 |
 | Resume career inventory 2022-2026 | `/Users/rutong.lin01/Documents/rutong个人/resume-career-inventory-2022-2026.md` | 2026-09-07 已读。作为完整履历事实库；正式简历只使用已确认事实，并保持个人机制、组织结果和当前 live 状态的证据边界。 |
+| Obsidian reviewed knowledge workspace | `/Users/rutong.lin01/Documents/Obsidian Vault` | 2026-10-20 已核对 review-first 结构：源系统保持 Source of Truth，会议输出先进入待确认层，经 Owner 核对 Decisions、Actions、Owners、Deadlines 与 Open Questions 后再升级为稳定知识；不得覆盖个人手写 Todo。 |
 | CNCB BI monthly meeting transcript | `/Users/rutong.lin01/Documents/CNCB BI monthly meeting 2026-09-10 09:56(GMT+8:00).txt` | 2026-10-10 已复核。用于区分 Action Item、Dedicated Sync、Open Question，并把 project status / housekeeping 留在 workstream tracker。 |
 | CENO Knowledge Workbench demo | `/Users/rutong.lin01/Documents/ChatGPT/latam/ceno-knowledge-workbench-demo` | 2026-10-10 已读。Curated MCP & Skills、Loop canonical catalog 和 bundle publish 模型已确认；browser regression 与 scoped commit 证据仍是 `partial`。 |
 | CNLS FBS events replacement artifact | `/Users/rutong.lin01/Documents/ChatGPT/LFF/cnls-fbs-sku-monthly-inbound-pipeline-updated.md` | 2026-10-09 已读。记录 source mapping、30/30 partition gate、model/rank reconciliation 和 Diana runtime replay。 |

@@ -15,6 +15,12 @@ Rutong 的长期知识沉淀放在 GitHub repo：`kohl-lin/rutong-personal`。
 3. Rutong 确认后再 commit / push。
 4. 需要 Codex 全局可用的 skill，必须同步到 `~/.codex/skills/<skill-name>/`。
 
+## Review-first Promotion
+
+- 原始 source system 保持 authoritative；AI 会议摘要、检索结果和 action extraction 先作为 evidence / inbox。
+- Owner 核对 Decisions、Actions、Owners、Deadlines、Open Questions 与知识候选后，稳定结论才升级到长期知识层。
+- 自动同步不得覆盖个人手写 Todo、临时笔记或尚未确认的判断。
+
 ## Neatness Scan
 
 定期检查：

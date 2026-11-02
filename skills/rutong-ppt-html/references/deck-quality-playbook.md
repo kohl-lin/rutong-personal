@@ -12,8 +12,8 @@
 
 ## 页面质量闸门
 
-- 一页有一个 dominant visual。
-- 支撑信息最多 1-2 个 callout。
+- 一页围绕一个主结论建立清晰阅读路径；主结构可由互相对应的矩阵、流程和证据组构成。
+- 支撑信息数量由论证需要决定：摘要只保留关键机制，重复证据用统一编号、尺寸和对齐组织；优先保证正常展示尺寸下的可读性。
 - 表格必须服务比较、owner、scorecard、stage gate 或 operating model，不能只是装 prose。
 - 箭头只用于真实 sequence、dependency 或 handoff。
 - 可见文字必须是 audience-facing，不要出现 prompt residue 或内部推理。
@@ -36,3 +36,4 @@
 - `roadmap`：horizon、milestone、owner、risk。
 - `screenshot evidence`：大截图 + 2-3 个 callout。
 - `executive flow`：把大型工程图压缩为 3-4 步用户结果链；原始技术图留在 appendix / source，不直接塞进老板页面。
+- `organization co-build`：团队特点映射落地优势，再用角色 × 阶段矩阵说明主导权转移；后续页连接共享底座、使用证据和业务能力生产。详见 `organization-cobuild-patterns.md`。

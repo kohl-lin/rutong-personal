@@ -30,6 +30,14 @@
 - Saved definition 和 static check 只证明 SQL 已形成；runtime success 需要实际 replay / execution evidence，downstream persistence 需要独立 readback。
 - Shared DWS 出现重复或指标放大时，先证明唯一 grain、producer lineage 和所有 downstream consumers；consumer impact 明确后再决定 production change。
 
+## Owner Attribution / Override Source
+
+- 业务已指定 latest-owner 或其他 override source 时，先检查其 coverage、join key、freshness、唯一性和生成逻辑；不要先在 consumer 增加例外映射。
+- 权威 owner source 应在目标 grain 上唯一，例如每个 `app_id` 一行。由 session-detail 直接导出的表可能因重复、行数上限或排序产生截断，缩短时间窗只能临时缓解。
+- 根因修复顺序：构建目标 grain 的权威 source → 重建 export / ingestion → 回查关键实体覆盖 → rerun consumers → 验证 downstream partition / output。
+- Saved definition、导出配置和 ingestion success 分别属于不同证据层；最终指标刷新需要 consumer runtime 与 persistence readback。
+- Source migration 后回查每个 production Scheduler task 的 active definition 与 `inputMarkers`，确认新 source、offset 和 dependency chain 已生效且旧 marker 已移除；manual run success 不能证明未来 schedule 不会等待旧依赖。
+
 ## 输出方式
 
 Rutong 通常要两层输出：

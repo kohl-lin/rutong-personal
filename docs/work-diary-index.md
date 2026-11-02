@@ -58,6 +58,12 @@
 - 共享 DWS 出现重复或指标放大时，先证明唯一 grain、producer lineage 和 downstream consumers；下游 IPI 或 dashboard 只负责暴露症状，production change 等 consumer impact 明确后再推进。
 - Sheet 写入前确认输入值是 increment 还是 final total，先读 header 与样例，再做 narrow-range batch update；readback 同时覆盖写入范围和相邻保护范围。
 - Curated Workbench 用 metadata 决定可见资源，完整 catalog 与 publish 由 canonical owner 承接；syntax / diff 检查只支持 static validation，浏览器交互、角色可见性和 copy flow 需要独立验证。
+- 用户限定检索来源或关闭 fallback 时，来源边界属于答案正确性；允许来源没有权威命中就报告 `evidence insufficient`，不自动切换到其他知识系统。
+- Owner attribution 异常先检查 override source 的覆盖、key 格式、freshness 与 grain。上游应提供每个 `app_id` 一行的权威 latest-owner source；修复后依次验证导出、ingestion、consumer runtime 与下游持久化，不能用 saved SQL 代替刷新证据。
+- AI 会议摘要和检索结果先进入 review inbox；Owner 核对决策、行动、负责人、截止时间与待决问题后，稳定结论才升级到长期知识层。
+- 改写 follow-up、邮件或 tracker 文案时保留用户给出的 scope、Owner 与 action count；合并和澄清不能自动生成新 deliverable。
+- Source migration 完成后，除 runtime 与下游 partition 外，还要回查 Scheduler `inputMarkers` 是否与新 SQL source 对齐；手工成功运行不能证明后续定时任务不会等待旧 marker。
+- Awards / nomination 的可见文案用自然、business-first 的结果叙事；source caveat 放 notes。Usage / session 证明 adoption，L3 business value 仍需要 period-scoped baseline、task volume 与 net human effort。
 
 ## 6 月已完成 / 活跃主题
 

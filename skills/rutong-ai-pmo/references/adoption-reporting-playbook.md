@@ -37,6 +37,13 @@
 - Weak evidence 降低 confidence 或限制推荐强度，不自动否决；核心 winning rationale 不能只依赖无法验证的 claim。
 - Awards / Incentives 的具体 rubric、权重和 verification 使用 `cncb-ai-award-judge`，不要复制到本 skill。
 
+## Nomination / Evidence Packaging
+
+- 可见 nomination 文案先说明产品或项目是什么、解决什么痛点、交付了哪些具体工作流或资产、带来什么 period-scoped 结果；用自然、business-first 的语言，不把 audit log 直接贴进表单。
+- Source、时间窗、口径和 unresolved caveat 放在 cell notes 或 supporting evidence，保留审计能力且不挤占主叙事。
+- Usage、session、trace 证明 adoption signal，不自动等于完成任务数或 L3 business value。量化价值需要 before/after baseline、同一期间的 task volume、net human review effort 与可归因范围。
+- 低分诊断分开判断 writing quality、evidence packaging 与 project weakness，再决定改文案、补证据或保持原评分。
+
 ## Audit / Tracker Status Wording
 
 - 报告 weekly tracker 或 PMO audit 时，明确区分 `preflight blocked`、已完成 source/domain/live audit、已完成 writeback / publication。

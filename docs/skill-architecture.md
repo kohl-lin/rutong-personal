@@ -2,7 +2,7 @@
 
 ## 推荐结构
 
-使用 1 个总入口 skill + 5 个聚焦执行 skill。
+Rutong 核心协作使用 1 个总入口 skill + 5 个聚焦执行 skill；可独立分享的通用能力作为相邻 skill，不并入个人路由树。
 
 | Skill | 用途 |
 |---|---|
@@ -12,6 +12,7 @@
 | `rutong-ppt-html` | PPT 和 HTML deck 生产、layout、visual QA、source sync |
 | `rutong-script` | Speaker notes、培训讲稿、facilitation、受众适配 |
 | `rutong-bi-sql` | SQL、Diana、BI analysis、LFF Ops、CNLS、指标诊断 |
+| `google-sheet-app-script` | 通用 Google Sheet → Apps Script Web App 教学、原型、部署、权限与性能治理 |
 
 ## 2026-07-15 更新
 
@@ -100,6 +101,14 @@
 - `rutong-ai-pmo` 增加 management tracker admission gate：明确 commitment / next step、专项对齐和未决问题分别进入 `Action Item`、`Dedicated Sync`、`Open Question`。
 - `rutong-bi-sql` 增加 source replacement 的 partition completeness、runtime replay、shared-table grain / consumer impact 和 narrow Sheet writeback 门禁。
 - `rutong-ppt-html`、`rutong-script`、`rutong-tactful-comms` 本周没有新的稳定行为规则，保持不变。
+
+## 2026-11-02 更新
+
+- 新增独立通用 `google-sheet-app-script` skill：先锁定 Raw Data、目标输出和数据契约，再用最小只读闭环验证 Sheet → Code.gs → index.html → `/exec`；大数据分别评估后端扫描量与浏览器返回量。
+- `rutong-ppt-html` 新增从 Rutong 亲写组织共建页面提炼的“试点依据与角色接棒 → 底座、使用证据与能力扩散”模式，详细规则放在 `references/organization-cobuild-patterns.md`。
+- `rutong-working-style` 增加 retrieval source boundary 与 review-first knowledge promotion；`rutong-bi-sql` 增加 latest-owner override source 的上游 grain / coverage 修复门禁。
+- `rutong-working-style` 补充 supplied-copy scope / action-count 保护；`rutong-bi-sql` 补充 source migration 后的 Scheduler marker gate；`rutong-ai-pmo` 补充 nomination 主叙事与 supporting evidence 分层。
+- `rutong-script`、`rutong-tactful-comms` 没有新的稳定行为规则，保持不变。
 
 ## 为什么不做一个大 Skill
 

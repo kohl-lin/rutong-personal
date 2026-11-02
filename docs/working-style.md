@@ -19,6 +19,9 @@ Rutong 把 Codex 当成执行伙伴，而不是 brainstorming assistant。默认
 - 管理层交流或跨团队分享总结优先读附件、文字稿和 transcript；deck 用于校准名称、结构和数字，不替代会议原意。
 - 会议 follow-up 要重新核对 transcript，只把明确承诺、具体 next step、需要专项对齐的议题或待决问题放进管理 tracker；项目进展、roadmap 和 housekeeping 留在各自 workstream。
 - 用户确认某页或某段可保留时，只改指定范围；用户要文字 polish 时直接返回文字，不把 source link 自动解释成文件编辑授权。
+- 用户限定检索来源或关闭 fallback 时，严格保留该边界；允许来源没有权威命中就明确写 `evidence insufficient`，不自动改用其他系统补答案。
+- AI 会议摘要、检索结果和 action extraction 先作为 evidence / inbox；Owner 核对后，稳定结论才进入长期知识层，个人手写 Todo 保持不变。
+- 改写已有 follow-up、邮件或 tracker 文案时，保留原 scope、Owner 与 action count；合并或澄清不能自动变成新增工作。
 
 ## 第一性原理澄清
 

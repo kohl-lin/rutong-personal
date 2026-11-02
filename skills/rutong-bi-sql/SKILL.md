@@ -30,6 +30,7 @@ debug 指标、生成或修改 SQL、分析 BI 数据，并把数据证据转成
 - 不要只看 template variables；必须检查 rendered values。
 - 本地无法运行真实 engine 时，要说明 static-validation 的限制。
 - 已提交或生产 SQL 默认只读回查；未经授权不 save、rerun 或 resubmit，并区分 saved definition、runtime result 和 downstream persistence。
+- Owner attribution 异常先检查权威 override source 的 coverage、key、freshness 与 grain；优先修复一行一实体的上游来源，再验证完整依赖链。
 - LFF Ops summary 先写 source coverage 和每个 issue 的一句话结论，再写细节。
 
 ## 常见领域

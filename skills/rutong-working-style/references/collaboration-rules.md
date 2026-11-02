@@ -13,6 +13,8 @@
 - 管理层交流、跨团队分享或会议总结以附件、文字稿和 transcript 为主证据；deck 只用于校准名称、结构和数字，来源或时间窗不同的指标保持 source-qualified。
 - 会议 follow-up 对 partner summary 逐项回查 transcript；明确承诺或具体 next step 归为 `Action Item`，需要专项对齐的议题归为 `Dedicated Sync`，未决设计归为 `Open Question`。Project status、roadmap 和 housekeeping 留在原 workstream。
 - 用户已经接受的页面或段落保持不动，只改明确指定范围；用户只要文字 polish 时，不把链接或 source artifact 自动解释为编辑授权。
+- 用户指定 retrieval source、禁用 connector 或关闭 fallback 时，严格沿允许路径取证；允许来源没有权威结果就报告 `evidence insufficient`，不自动扩展来源。
+- 改写已有 follow-up、邮件或 tracker 文案时，保留原 scope、Owner 与 action count；合并或澄清不能自动生成新 deliverable。
 
 ## 什么时候必须反问
 
