@@ -9,6 +9,15 @@ description: 为 Rutong Lin 创建、修改、review 或包装 PPT 和 HTML deck
 
 创建或修改能直接使用的 presentation surface：editable PPTX、HTML deck，或可在浏览器打开的 slide preview。不要把这个 skill 当成讲稿写作 skill。
 
+## 默认路由与优先级
+
+- PPT / deck：以 `cncb-deck` 为默认视觉标准，优先使用用户认可的 CNCB/Shopee golden samples；本 skill 负责组织流程与交付检查。
+- HTML：以 [交互教材 golden sample](references/interactive-html-golden-sample.md) 为默认参考，包含分组导航、折叠互动和服务理解的 visuals，按网页形式组织阅读与操作。
+- 当前明确要求与指定源稿优先；已认可样例优先于通用视觉建议。制作工具按交付格式选用，遵循已确定的风格。
+- Storyline 已获批准即可继续制作；用户要求先讨论时，先完成文字讨论。
+- 观察到同一 skill 反复引发大幅改写或明确负面反馈时，向用户指出具体 skill、重复问题及建议修订方向，由用户决定调整。区分 skill 规则问题、执行失误与需求变化。
+- 只有具备实际使用记录时才报告使用率；没有统计时说明未知。可在自然复盘节点提示有证据的低使用或职责重叠，保留 skill，等待用户决定修改或删除。
+
 ## 先读
 
 总是先读：

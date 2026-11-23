@@ -65,6 +65,15 @@
 - Source migration 完成后，除 runtime 与下游 partition 外，还要回查 Scheduler `inputMarkers` 是否与新 SQL source 对齐；手工成功运行不能证明后续定时任务不会等待旧 marker。
 - Awards / nomination 的可见文案用自然、business-first 的结果叙事；source caveat 放 notes。Usage / session 证明 adoption，L3 business value 仍需要 period-scoped baseline、task volume 与 net human effort。
 
+## 11 月新增稳定信号
+
+- UI、网页和 dashboard 的视觉制作先用 `rutong-visual-design` 校准层级与信息取舍；PPT 默认使用 `cncb-deck` 的 CNCB/Shopee 视觉规范，HTML 培训页面参考交互教材样例。
+- 月度 project-list 的“搬运/同步”是 C 列以后的完整字段对账，不是 impact-only update；先复用上月已验证 mapping，再 readback 字段、公式和保护范围。
+- Roadmap 和治理文案分开 ongoing operations、停止新 intake、冻结增量、锁定 future commitments 与 migration；计划、TBC 和口头讨论不写成已交付或已决定。
+- AI 会议或知识系统的 MCP、fixture 测试和 endpoint health 只证明技术通道或局部验证；official freshness、production cost、adoption、quality 与 UAT 分别取证。
+- 绩效或口头反馈材料先区分已确认支持、个人估计、口头支持与 future opportunity；薪酬、职级、地点和职责变化要等待正式确认。
+- 分工未明确时，用“确认当前分工 + 询问具体配合范围”保持局部参与，整体统筹和最终收口保留确认步骤。
+
 ## 6 月已完成 / 活跃主题
 
 - AI Knowledge plan：Knowledge、Echo、Atlas、AI Eco PMO tracker、enterprise knowledge governance、Q2 update。

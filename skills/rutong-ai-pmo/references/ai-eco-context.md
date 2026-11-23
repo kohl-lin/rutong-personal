@@ -51,6 +51,8 @@ Rutong 的角色接近 AI strategy PMO + product delivery operator：
 - Official answer 至少携带 source、Owner、version / update time、scope、permission 和 expiry。
 - 证据冲突时并列展示；证据不足时拒答或路由给 Owner；反复出现且完成 review 的问题可沉淀为 official answer。
 - `PREG` 不是统一标准缩写；使用前先确认具体含义。
+- MCP 是访问通道，不替代 originals 的 ownership、freshness、review 和 quality。Originals 留在批准的知识源，indexed knowledge、permission-filtered discovery 和 Skill publishing 保持各自职责。
+- Fixture-level payload reduction、endpoint health 或测试通过只能证明对应技术层；生产成本、adoption、quality 和 UAT 需要独立证据。
 
 ## 工作原则
 

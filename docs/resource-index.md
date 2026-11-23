@@ -18,6 +18,7 @@
 
 - 2026-10-26：公开 `neat-freak`、training HTML、Context Infrastructure article 与 reference implementation 返回 HTTP 200；全部已登记 Google private resources 在未登录请求中返回 HTTP 401；DataSuite、Diana、MLP 与 GitLab 私有入口返回 HTTP 200，只证明入口可达，内容继续标记 `blocked/unknown`。
 - 2026-11-02：复核结果与 2026-10-26 一致；公开资源返回 HTTP 200，Google private resources 在未登录请求中返回 HTTP 401，DataSuite、Diana、MLP 与 GitLab 私有入口 HTTP 200 仍只证明入口可达，内容保持 `blocked/unknown`。
+- 2026-11-23：公开资源返回 HTTP 200，Context Infrastructure article 返回 HTTP 403；Google private resources 在未登录请求中返回 HTTP 401。DataSuite、Diana、MLP 与 GitLab 入口可达性仍需在已认证内容会话中复核，相关正文保持 `blocked/unknown`。
 
 ## 培训 Phase 1
 
@@ -32,6 +33,7 @@
 | 资源 | 链接 | 当前记录 |
 |---|---|---|
 | CENO 组织共建 PPT 亲写样本 | https://docs.google.com/presentation/d/1EPUmojUzgsYc2ji1mdpJT_JANVnkfQSknCKyzjxyGO4/edit | 2026-10-23 已认证读取前两页原生文本、表格并核对浏览器画面；Rutong 确认亲写。P1 `h46ab5047580571ae_0_292`，P2 `h46ab5047580571ae_0_128`。用于 `skills/rutong-ppt-html/references/organization-cobuild-patterns.md` 的叙事和视觉规则；WIP 内容的业务状态须另行核实。 |
+| Interactive HTML golden sample | https://script.google.com/a/macros/shopee.com/s/AKfycbwVynQVJNmW8KKgerIxw3LCuJ3TftWbUVhYrQeW5cv4qRL4uRORRA7jo_9gyAcgO1nC/exec | 2026-11-04 已检查 landing page；用户确认导航、折叠互动和 visuals 为默认 HTML 培训/展示参考。具体 expand/collapse 行为仍应在交付前用浏览器验证。 |
 | Macro first report PPT | https://docs.google.com/presentation/d/1DpHBeZrc0dg3VTuAieflfyCE8ZgBMMgNyidycAXVLCU/edit?slide=id.g3d04a25b040_0_87#slide=id.g3d04a25b040_0_87 | 2026-07-06 本地读取时 Slides API 因 `SERVICE_DISABLED` 被拦。需要内容时走 Drive export fallback。 |
 | AI Eco report PPT | https://docs.google.com/presentation/d/13i961-OItGmA-Dhf8DxcaEteg1yGJmXSDqFexAcoLl8/edit?slide=id.g3d04a25b040_0_87#slide=id.g3d04a25b040_0_87 | 2026-07-06 本地读取时 Slides API 因 `SERVICE_DISABLED` 被拦。需要内容时走 Drive export fallback。 |
 | Knowledge / Echo / Atlas PMO sheet | https://docs.google.com/spreadsheets/d/1m0zrgepYbvKHAJrgtsILqzgTCWyBntATONLG6d-8qts/edit?gid=525686385#gid=525686385 | 2026-07-06 已读。Roadmap 包含 Cross-Knowledge、Macro dependency、Echo、Atlas 和 knowledge quality workstreams。 |

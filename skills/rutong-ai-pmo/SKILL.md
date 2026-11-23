@@ -41,6 +41,7 @@ AI Eco 是 CNCB AI 生态体系搭建项目。它通过渐进式 delivery 提升
 - 涉及 CNCB AI Awards / AI Incentives 评审时，优先使用 `cncb-ai-award-judge`；本 skill 只保留 PMO context 和 leadership summary。
 - 先判断 ownership，再判断 status；不要用 source `Done`、GitLab commit 或可见 UI 直接推导 UAT / 上线。
 - 在 AI Eco Weekly Tracker 中，把 `上线/已修复` 保留为 Rutong 最终确认的 terminal state。
+- 月度 project-list 的“搬运/同步”按 C 列以后做完整字段对账；历史映射、目标格式和当前手工数值需要重新读取后再写。
 - Enterprise knowledge 采用 owner-reviewed official answer + permission-filtered retrieval；使用 `PREG` 前先确认具体含义。
 - Rutong 已确认的 ownership、延期或 terminal-state 决定直接驱动 ETA、Latest Evidence 和历史对齐，不重复打开同一问题。
 - 避免泛泛 AI slogans。

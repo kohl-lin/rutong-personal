@@ -50,6 +50,21 @@
 - `preflight blocked` 只能说明本轮没进到完整审计或写回，不是“部分完成发布”。
 - PIC reviewed 的行刷新 O `Last Updated`；未闭环项在 L `Latest Evidence` 保留 PIC 的真实原因。
 
+## Monthly Tracker Transfer
+
+- 用户说“搬运”“同步”或沿用上月的做法时，先读取上月已验证的 source-to-target row mapping，再同步 C 列以后的完整字段，包括新增项目、描述、Owner、status、ETA 和 narrative。
+- 当前 target 中已有的 Cancelled / Suspend 项目同步真实状态；source 中新增但已取消或暂停的项目，按用户指令排除新行。
+- 保留仍有效的 target email formatting、历史 Project ID、PMO PIC 和 first-registration month；source 空值不能自动清掉已确认的历史值。
+- 把最新 narrative 标为 `Latest project progress:`，避免与 Status 混淆。
+- 用户手工修改金额或公式后，重新读取当前 target 再计算 totals；不得复用写回前的缓存数值。
+- 写回后分别 readback 字段、公式和相邻保护范围；遇到 invalid format run 时先修正范围再写。
+
+## Plan / Decision Boundary
+
+- Roadmap 文案分别表达 ongoing operations、停止新需求、冻结增量维护、锁定 future release commitments 和 migration；计划日期与 TBC 不等于已交付。
+- 会议中的开放讨论、理解与愿意继续讨论，不等于已决定规则或已承诺 ETA。后续沟通写清议题、当前状态和待确认动作。
+- 口头或自动生成的支持信号降低不确定性，但不会跨过正式确认门；薪酬、职级、地点、汇报关系或治理权限以正式结果为准。
+
 ## Impact / KPI Explanation
 
 - 解释 adoption / impact 时写清公式、source value 和 derived value。

@@ -31,4 +31,5 @@
 - `rutong-ppt-html`：PPT 和 HTML deck 工作流。
 - `rutong-script`：speaker notes、培训讲稿、受众适配。
 - `rutong-bi-sql`：SQL、Diana、LFF Ops、CNLS、指标诊断。
+- `rutong-visual-design`：UI、网页、dashboard、PPT 和 HTML 的视觉层级与审阅规则。
 - `google-sheet-app-script`：把 Google Sheet 转成安全、可验证、可维护的 Apps Script Web App。

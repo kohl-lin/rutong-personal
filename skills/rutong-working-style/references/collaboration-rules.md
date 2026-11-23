@@ -15,6 +15,7 @@
 - 用户已经接受的页面或段落保持不动，只改明确指定范围；用户只要文字 polish 时，不把链接或 source artifact 自动解释为编辑授权。
 - 用户指定 retrieval source、禁用 connector 或关闭 fallback 时，严格沿允许路径取证；允许来源没有权威结果就报告 `evidence insufficient`，不自动扩展来源。
 - 改写已有 follow-up、邮件或 tracker 文案时，保留原 scope、Owner 与 action count；合并或澄清不能自动生成新 deliverable。
+- 处理职业对话或绩效材料时，先读取完整上下文，并把已确认支持、个人估计、口头支持和未来机会分别标记；口头信号不能写成正式承诺。
 
 ## 什么时候必须反问
 

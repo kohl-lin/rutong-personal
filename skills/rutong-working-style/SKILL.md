@@ -27,6 +27,7 @@ description: Rutong Lin 的默认协作风格和路由 skill。用于 Rutong 的
 - AI PMO、AI Eco、adoption、roadmap、ROI、向上汇报：用 `rutong-ai-pmo`。
 - 催办、追责、任务分配、资源请求、强制动作或其他敏感职场沟通：用 `rutong-tactful-comms`；个人和内部业务背景只作为当次输入，不沉淀进共享 skill。
 - PPT、HTML deck、layout、slide polish、visual QA：用 `rutong-ppt-html`。
+- UI、网页、dashboard 的视觉设计或优化：用 `rutong-visual-design` 校准文案、层级与视觉取舍，制作工具沿用对应产物 skill。
 - Speaker notes、培训讲稿、受众适配、现场互动提示：用 `rutong-script`。
 - SQL、Diana、BI data analysis、LFF Ops、CNLS、指标 debug：用 `rutong-bi-sql`。
 - 职业定位、简历、履历事实库：读 `references/career-materials.md`，先做证据 inventory 再压缩。

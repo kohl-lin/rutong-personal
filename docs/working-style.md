@@ -22,6 +22,8 @@ Rutong 把 Codex 当成执行伙伴，而不是 brainstorming assistant。默认
 - 用户限定检索来源或关闭 fallback 时，严格保留该边界；允许来源没有权威命中就明确写 `evidence insufficient`，不自动改用其他系统补答案。
 - AI 会议摘要、检索结果和 action extraction 先作为 evidence / inbox；Owner 核对后，稳定结论才进入长期知识层，个人手写 Todo 保持不变。
 - 改写已有 follow-up、邮件或 tracker 文案时，保留原 scope、Owner 与 action count；合并或澄清不能自动变成新增工作。
+- 分工尚未明确时，先确认当前分工和需要自己配合的具体范围；局部响应可以明确，整体统筹与最终收口保留确认步骤。
+- 职业对话和绩效材料区分已确认支持、个人估计、口头支持与未来机会；正式承诺以书面结果为准。
 
 ## 第一性原理澄清
 

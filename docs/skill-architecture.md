@@ -12,6 +12,7 @@ Rutong 核心协作使用 1 个总入口 skill + 5 个聚焦执行 skill；可�
 | `rutong-ppt-html` | PPT 和 HTML deck 生产、layout、visual QA、source sync |
 | `rutong-script` | Speaker notes、培训讲稿、facilitation、受众适配 |
 | `rutong-bi-sql` | SQL、Diana、BI analysis、LFF Ops、CNLS、指标诊断 |
+| `rutong-visual-design` | UI、网页、dashboard、PPT 和 HTML 的视觉层级、配色、字号、对齐与审阅规则 |
 | `google-sheet-app-script` | 通用 Google Sheet → Apps Script Web App 教学、原型、部署、权限与性能治理 |
 
 ## 2026-07-15 更新
@@ -109,6 +110,13 @@ Rutong 核心协作使用 1 个总入口 skill + 5 个聚焦执行 skill；可�
 - `rutong-working-style` 增加 retrieval source boundary 与 review-first knowledge promotion；`rutong-bi-sql` 增加 latest-owner override source 的上游 grain / coverage 修复门禁。
 - `rutong-working-style` 补充 supplied-copy scope / action-count 保护；`rutong-bi-sql` 补充 source migration 后的 Scheduler marker gate；`rutong-ai-pmo` 补充 nomination 主叙事与 supporting evidence 分层。
 - `rutong-script`、`rutong-tactful-comms` 没有新的稳定行为规则，保持不变。
+
+## 2026-11-23 更新
+
+- 将全局已安装的 `rutong-visual-design` 纳入 repo，作为 UI、网页、dashboard 与 deck 视觉判断的相邻 skill；制作工具继续由对应产物 skill 承担。
+- `rutong-ppt-html` 补充默认路由：PPT 使用 `cncb-deck` 的 CNCB/Shopee 视觉标准，HTML 教学页面使用交互教材 golden sample。
+- `rutong-working-style` 增加绩效信号 certainty 分层；`rutong-tactful-comms` 增加通用 ownership 未明确时的局部参与表达。
+- `rutong-ai-pmo` references 补充 monthly tracker 全字段同步、plan / decision 边界和 knowledge-system evidence layers。`rutong-script`、`rutong-bi-sql` 保持不变。
 
 ## 为什么不做一个大 Skill
 
