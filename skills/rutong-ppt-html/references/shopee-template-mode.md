@@ -18,8 +18,9 @@ Skill root 是 `rutong-ppt-html/`。所有路径均从 skill root 解析，不�
 
 1. 用户当前明确指令。
 2. 用户提供的 source deck 或 template。
-3. Rutong 的 source fidelity、answer-first、evidence boundary 和 visual QA 规则。
-4. 本 Shopee template 的 layout、brand 与 runtime 规则。
+3. `rutong-ppt-html` 的表达、正文结构、source fidelity、evidence boundary 和 visual QA 规则。
+4. `cncb-deck` 的 Shopee / CNCB 品牌规范与认可样例。
+5. 本 bundle 的格式实现与 runtime 规则；其中视觉规格按已选品牌规范和模板应用。
 
 用户提供模板时跟随用户模板。Shopee bundle 是可选模板，不覆盖更具体的 source-of-truth。
 

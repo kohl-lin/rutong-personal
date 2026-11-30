@@ -19,6 +19,7 @@
 - 2026-10-26：公开 `neat-freak`、training HTML、Context Infrastructure article 与 reference implementation 返回 HTTP 200；全部已登记 Google private resources 在未登录请求中返回 HTTP 401；DataSuite、Diana、MLP 与 GitLab 私有入口返回 HTTP 200，只证明入口可达，内容继续标记 `blocked/unknown`。
 - 2026-11-02：复核结果与 2026-10-26 一致；公开资源返回 HTTP 200，Google private resources 在未登录请求中返回 HTTP 401，DataSuite、Diana、MLP 与 GitLab 私有入口 HTTP 200 仍只证明入口可达，内容保持 `blocked/unknown`。
 - 2026-11-23：公开资源返回 HTTP 200，Context Infrastructure article 返回 HTTP 403；Google private resources 在未登录请求中返回 HTTP 401。DataSuite、Diana、MLP 与 GitLab 入口可达性仍需在已认证内容会话中复核，相关正文保持 `blocked/unknown`。
+- 2026-11-30：公开资源返回 HTTP 200，Context Infrastructure article 返回 HTTP 403；Google private trackers 在未登录请求中返回 HTTP 401；Reg LLM PMO 平台入口返回 HTTP 200，仅证明入口可达，项目内容与提交状态需在已认证会话中复核。
 
 ## 培训 Phase 1
 
@@ -40,6 +41,13 @@
 | AI Eco roadmap / archive tracker | https://docs.google.com/spreadsheets/d/1C-DbQoMJA63R1LLu3nWkhKMhMOXjGbusQANQrW2G3KE/edit?gid=231054361#gid=231054361 | 2026-07-06 已读。保留为 quarterly roadmap 与 archive source，不再作为当前 weekly cockpit。 |
 | Current AI Eco Weekly Tracker | https://docs.google.com/spreadsheets/d/1A4vHBp1Y-ZmSCEMM15fJwrvf1yv6jrLlCpMg2o5mxug/edit?gid=71307472#gid=71307472 | 2026-07-21 已核对。单页任务细项 tracker；J 是当前 PMO 状态，Q:AL 是 Rutong 确认后的周历史。 |
 | 2026 work diary | https://docs.google.com/spreadsheets/d/1aZ4GTOWWdr9DnHY2S6jTMzJvd2r9vG1qi3KK6vaMdHU/edit?gid=1636212844#gid=1636212844 | 2026-07-06 已读 preview。是当前 WIP 和已完成 AI/BI workstream 的来源。 |
+
+## Reg LLM PMO
+
+| 资源 | 链接 | 当前记录 |
+|---|---|---|
+| Reg LLM PMO submission platform | https://ai.extension.shopee.io/ai | 2026-11-25 已在已认证会话检查 Projects Submission、User Guide 与审计页。2026-11-30 未登录探活仅证明入口 HTTP 200；当前项目、审计和审批状态须另行读取。 |
+| CNCB LLM Project Tracker | https://docs.google.com/spreadsheets/d/1-32UjvQ5Fv6OW3yJyNJFl9qZvKQCDu4qraGLYBWsYeQ/edit | 2026-11-25 已同步并回读 11 月 Tracker。月度源表由当月工作簿 History version 定位；Tracker 结构和平台状态在每次执行前复核。 |
 
 ## 本地资源
 

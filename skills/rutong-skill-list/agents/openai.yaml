@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rutong Skill List"
+  short_description: "Router for Rutong's personal skills"
+  default_prompt: "Use $rutong-skill-list to choose the right Rutong-specific skill before working on my request."

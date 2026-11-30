@@ -13,6 +13,8 @@ Rutong 核心协作使用 1 个总入口 skill + 5 个聚焦执行 skill；可�
 | `rutong-script` | Speaker notes、培训讲稿、facilitation、受众适配 |
 | `rutong-bi-sql` | SQL、Diana、BI analysis、LFF Ops、CNLS、指标诊断 |
 | `rutong-visual-design` | UI、网页、dashboard、PPT 和 HTML 的视觉层级、配色、字号、对齐与审阅规则 |
+| `reg-llm-pmo-submit` | CNCB Reg LLM 月度 Tracker、impact 对比、项目上传和审计准备 |
+| `rutong-skill-list` | 个人方法、品牌规范与本地工具的分层导航 |
 | `google-sheet-app-script` | 通用 Google Sheet → Apps Script Web App 教学、原型、部署、权限与性能治理 |
 
 ## 2026-07-15 更新
@@ -117,6 +119,13 @@ Rutong 核心协作使用 1 个总入口 skill + 5 个聚焦执行 skill；可�
 - `rutong-ppt-html` 补充默认路由：PPT 使用 `cncb-deck` 的 CNCB/Shopee 视觉标准，HTML 教学页面使用交互教材 golden sample。
 - `rutong-working-style` 增加绩效信号 certainty 分层；`rutong-tactful-comms` 增加通用 ownership 未明确时的局部参与表达。
 - `rutong-ai-pmo` references 补充 monthly tracker 全字段同步、plan / decision 边界和 knowledge-system evidence layers。`rutong-script`、`rutong-bi-sql` 保持不变。
+
+## 2026-11-30 更新
+
+- 新增 `reg-llm-pmo-submit`，把 CNCB Reg LLM 月度提报沉淀为完整流程：Project ID 对齐、月度 Tracker 全字段同步、变化报告、普通上传与审计提交的分阶段确认。
+- `reg-llm-pmo-submit` 固化 Live 项目 impact 缺失/为零的 PMO 核实提醒、`Direct > 200k OR TTL > 200k` 审计门槛、`Suspend → Cancelled` 提交映射、逐联系人邮箱校验与 512 字符检查。
+- 新增 `rutong-skill-list` 作为个人方法与本地能力的导航；`rutong-ppt-html` 与 `cncb-deck` 的职责拆分为“内容结构”和“品牌呈现”，repo 继续保留模板执行资产。
+- `rutong-working-style` 与 `rutong-ai-pmo` 增加 Reg LLM 路由；`rutong-tactful-comms`、`rutong-script`、`rutong-bi-sql` 没有新增稳定规则。
 
 ## 为什么不做一个大 Skill
 

@@ -6,6 +6,7 @@
 - 内容别改时，只做 layout / visual preview。
 - Deck、TOC、页码、hidden slides、speaker notes 要同步。
 - 标题 answer-first，页面只承载一个主结论。
+- 英文标题用具体业务名词和直接动词，如 reduce、improve、launch、need、propose、recommend；审批、支持请求和问题页明确表达所需动作或问题，备份页保留清晰的事实标题。
 - 少写“不是 X，而是 Y”；直接写“X 应该服务 Y”或“当前结论是 X”。
 - 视觉强调要帮助阅读，不要做 AI 感装饰。
 - 用户提供 screenshot / template 后，优先跟随其视觉系统；不要继续维护风格不一致的早期方案。

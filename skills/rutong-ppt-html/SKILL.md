@@ -1,17 +1,25 @@
 ---
 name: rutong-ppt-html
-description: 为 Rutong Lin 创建、修改、review 或包装 PPT 和 HTML deck，覆盖 AI PMO、AI Eco、training、executive updates、Shopee internal report template、browser-editable HTML、source sync、visual QA 和 deck-specific quality gates。
+description: Rutong 的 PPT / HTML 表达与制作主入口。用于组织结论、摘要和证据，选择正文分栏、流程图、矩阵或截图版式，并执行源稿保真、预览和交付。Shopee / CNCB 场景组合 cncb-deck 的品牌模板。
 ---
 
 # Rutong PPT HTML
 
 ## 目的
 
-创建或修改能直接使用的 presentation surface：editable PPTX、HTML deck，或可在浏览器打开的 slide preview。不要把这个 skill 当成讲稿写作 skill。
+把 Rutong 的内容表达、正文布局和制作习惯应用到 editable PPTX、HTML deck 或 slide preview。
+
+## 职责分工
+
+- 本 skill 决定内容与结构：每页主结论、summary 的含义、证据分组、分栏选择、流程阶段、矩阵关系、阅读顺序和制作流程。
+- `cncb-deck` 决定 Shopee / CNCB 品牌呈现：logo、橙黑配色、标题栏、summary 区域的位置与外观、字体、间距、分隔线、页码和认可样例。
+- 标题与 summary 在这里提炼文案，在品牌模板中确定位置和样式；流程关系在这里确定，在品牌模板中确定节点和线条样式。
+- 按信息关系选择正文布局：并列比较用分栏，先后与接棒用流程，双维度关系用矩阵，实机证据用截图配标注。采用满足表达需要的结构。
+- 模板资产与制作脚本负责实现已选方案；品牌标准以 `cncb-deck` 或用户指定模板为准。
 
 ## 默认路由与优先级
 
-- PPT / deck：以 `cncb-deck` 为默认视觉标准，优先使用用户认可的 CNCB/Shopee golden samples；本 skill 负责组织流程与交付检查。
+- 本 skill 是 PPT / HTML 的主入口。Shopee / CNCB 工作汇报按默认品牌场景加载 `cncb-deck`，优先使用用户认可的 golden samples；其他场景按当前受众与用户指定模板选择品牌。
 - HTML：以 [交互教材 golden sample](references/interactive-html-golden-sample.md) 为默认参考，包含分组导航、折叠互动和服务理解的 visuals，按网页形式组织阅读与操作。
 - 当前明确要求与指定源稿优先；已认可样例优先于通用视觉建议。制作工具按交付格式选用，遵循已确定的风格。
 - Storyline 已获批准即可继续制作；用户要求先讨论时，先完成文字讨论。

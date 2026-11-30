@@ -25,6 +25,7 @@ description: Rutong Lin 的默认协作风格和路由 skill。用于 Rutong 的
 ## 路由到聚焦 Skill
 
 - AI PMO、AI Eco、adoption、roadmap、ROI、向上汇报：用 `rutong-ai-pmo`。
+- CNCB Reg LLM 月度项目提报、impact 核验与审计准备：用 `reg-llm-pmo-submit`。
 - 催办、追责、任务分配、资源请求、强制动作或其他敏感职场沟通：用 `rutong-tactful-comms`；个人和内部业务背景只作为当次输入，不沉淀进共享 skill。
 - PPT、HTML deck、layout、slide polish、visual QA：用 `rutong-ppt-html`。
 - UI、网页、dashboard 的视觉设计或优化：用 `rutong-visual-design` 校准文案、层级与视觉取舍，制作工具沿用对应产物 skill。

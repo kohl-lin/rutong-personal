@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reg LLM PMO 项目提交"
+  short_description: "同步 CNCB 月度项目，检查变化与 impact，分阶段确认上传和审计提交"
+  default_prompt: "使用 $reg-llm-pmo-submit 处理本月 CNCB 项目提报，先同步 Tracker 并生成月度对比和审计缺项报告，等我确认后上传。"

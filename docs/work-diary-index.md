@@ -73,6 +73,9 @@
 - AI 会议或知识系统的 MCP、fixture 测试和 endpoint health 只证明技术通道或局部验证；official freshness、production cost、adoption、quality 与 UAT 分别取证。
 - 绩效或口头反馈材料先区分已确认支持、个人估计、口头支持与 future opportunity；薪酬、职级、地点和职责变化要等待正式确认。
 - 分工未明确时，用“确认当前分工 + 询问具体配合范围”保持局部参与，整体统筹和最终收口保留确认步骤。
+- CNCB Reg LLM 月度提报以 Project ID 而非行号对齐；新增 Cancelled/Suspend 排除，已有项目变为这些状态时保留 ID 并更新，普通上传与审计 Submit for Approval 分别确认。
+- Reg 平台未明确规定所有状态 impact 必须大于 0；Live 项目 impact 缺失或为零属于 PMO 核实提醒。平台硬性校验、审计门槛、PMO warning 和已审计沿用记录分别取证。
+- Reg 提交版本保留内部状态与平台状态的区别，`Suspend` 映射为 `Cancelled`；多 PIC 邮箱逐个校验，平台文本字段按 512 字符上限重新压缩而非截断。
 
 ## 6 月已完成 / 活跃主题
 
