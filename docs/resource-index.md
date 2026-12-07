@@ -49,8 +49,8 @@
 |---|---|---|
 | Reg LLM PMO submission platform | https://ai.extension.shopee.io/ai | 2026-11-25 已在已认证会话检查 Projects Submission、User Guide 与审计页。2026-11-30 未登录探活仅证明入口 HTTP 200；当前项目、审计和审批状态须另行读取。 |
 | CNCB LLM Project Tracker | https://docs.google.com/spreadsheets/d/1-32UjvQ5Fv6OW3yJyNJFl9qZvKQCDu4qraGLYBWsYeQ/edit | 2026-11-25 已同步并回读 11 月 Tracker。月度源表由当月工作簿 History version 定位；Tracker 结构和平台状态在每次执行前复核。 |
-| 2026 CNCB AI PMO monthly source workbook | https://docs.google.com/spreadsheets/d/1MVU5QXD7xfVAUMOtxh27OLekx9oLaILZamMviuA_2MQ/edit | 2026-12-02 已在已认证会话读取并更新项目与 impact。用于月度项目源、Project ID、开始月份和 impact 核验；每次执行重新定位当月工作簿与可见表头。 |
-| AI PMO portfolio impact review workbook | https://docs.google.com/spreadsheets/d/1BGTXql1_MGWNCsPrEo0Nmztg0lE9uV-7xKCsYdrGHOQ/edit | 2026-12-02 已核验 H1/H2、valid/WIP、Top 5 与 contribution 的公式化汇总。作为组合分析模式来源，当前内容仍须在已认证会话中复核。 |
+| CNCB monthly project source workbook | https://docs.google.com/spreadsheets/d/1MVU5QXD7xfVAUMOtxh27OLekx9oLaILZamMviuA_2MQ/edit | 2026-12-02 已在已认证会话读取并更新项目与 impact。用于 Reg LLM 月度项目源、Project ID、开始月份和 impact 核验；每次执行重新定位当月工作簿与可见表头。 |
+| Reg LLM portfolio impact review workbook | https://docs.google.com/spreadsheets/d/1BGTXql1_MGWNCsPrEo0Nmztg0lE9uV-7xKCsYdrGHOQ/edit | 2026-12-02 已核验 H1/H2、valid/WIP、Top 5 与 contribution 的公式化汇总。作为 `reg-llm-pmo-submit` 的组合分析模式来源，当前内容仍须在已认证会话中复核。 |
 
 ## 本地资源
 

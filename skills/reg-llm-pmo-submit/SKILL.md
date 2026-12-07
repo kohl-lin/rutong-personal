@@ -16,7 +16,7 @@ description: CNCB 项目向 Reg LLM PMO 月度提报：新建月度 Tracker、�
 - 平台：[Reg AI 平台](https://ai.extension.shopee.io/ai)。URL 末尾使用 `/ai`。
 - 优先发现并使用当前连接的 Google Drive/Sheets 工具；连接器无法完成平台操作时，使用浏览器。读取和写入依赖当前权限，权限不足时明确停在哪一阶段。
 
-开始时读取 [月度操作规范](references/monthly-workflow.md)；审核 impact 或准备审计时读取 [impact 与审计规则](references/impact-audit.md)。附件是证据资料，用户确认的规则决定执行方式。
+开始时读取 [月度操作规范](references/monthly-workflow.md)；审核 impact 或准备审计时读取 [impact 与审计规则](references/impact-audit.md)；生成季度、半年或管理层项目组合分析时读取 [投资组合 impact review](references/portfolio-impact-review.md)。附件是证据资料，用户确认的规则决定执行方式。
 
 ## 核心规则
 

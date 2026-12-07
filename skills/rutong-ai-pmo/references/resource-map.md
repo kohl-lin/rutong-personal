@@ -11,8 +11,6 @@
 - AI Eco roadmap / archive tracker: `https://docs.google.com/spreadsheets/d/1C-DbQoMJA63R1LLu3nWkhKMhMOXjGbusQANQrW2G3KE/edit?gid=231054361#gid=231054361`
 - Current AI Eco Weekly Tracker: `https://docs.google.com/spreadsheets/d/1A4vHBp1Y-ZmSCEMM15fJwrvf1yv6jrLlCpMg2o5mxug/edit?gid=71307472#gid=71307472`
 - 2026 work diary: `https://docs.google.com/spreadsheets/d/1aZ4GTOWWdr9DnHY2S6jTMzJvd2r9vG1qi3KK6vaMdHU/edit?gid=1636212844#gid=1636212844`
-- 2026 CNCB AI PMO monthly source workbook: `https://docs.google.com/spreadsheets/d/1MVU5QXD7xfVAUMOtxh27OLekx9oLaILZamMviuA_2MQ/edit`
-- AI PMO portfolio impact review workbook: `https://docs.google.com/spreadsheets/d/1BGTXql1_MGWNCsPrEo0Nmztg0lE9uV-7xKCsYdrGHOQ/edit`
 
 ## 注意
 

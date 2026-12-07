@@ -129,7 +129,7 @@ Rutong 核心协作使用 1 个总入口 skill + 5 个聚焦执行 skill；可�
 
 ## 2026-12-07 更新
 
-- `rutong-ai-pmo` 增加投资组合 impact 的 H1/H2 口径：最新 impact 回填项目开始批次，valid 排除 Cancelled/Suspend、WIP 保留，并用公式化 Top N 汇总关联底表。
+- `reg-llm-pmo-submit` 增加投资组合 impact review reference：最新 impact 回填项目开始批次的 H1/H2，valid 排除 Cancelled/Suspend、WIP 保留，并用公式化 Top N 汇总关联底表。
 - `rutong-ppt-html` 的 AI PMO 页面规则增加 project mix / actual impact 的指标边界；`rutong-tactful-comms` 增加政策与服务切换时三类动作的分拆表达。
 - `rutong-working-style` 补充直接在现有表格上修改并沿用原结构；`rutong-script`、`rutong-bi-sql` 本周没有新增稳定规则。
 
