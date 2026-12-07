@@ -13,6 +13,8 @@
 
 Evidence label 要校准：分别写 `Observed delivery`、`Observed usage`、`Live mechanism proof` 和 `Quantified impact`。Memory call、trace、入口覆盖等 activity evidence 不能直接写成 cache-hit rate、cost saving 或业务 impact。
 
+跨市场、跨 domain 或跨 function 比较时，标题和 commentary 必须对应实际指标。只有项目数时使用 `project mix` 描述构成差异；已有 impact 金额或 heatmap 时，直接使用对应 impact 证据，避免用 project count 代替 impact 结论。
+
 AI Eco governance 页面先查 canonical repo / product-catalog 用词。AI Eco Workspace 作为 PMO operating layer 放在产品矩阵之外；治理规模与业务影响分开命名。保留关键数字和留白，不新增缺少决策价值的 headline metric，也不在可见页面放容易引出未准备细节的问题型数字。
 
 ## 推荐页面

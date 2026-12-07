@@ -77,6 +77,14 @@
 - Reg 平台未明确规定所有状态 impact 必须大于 0；Live 项目 impact 缺失或为零属于 PMO 核实提醒。平台硬性校验、审计门槛、PMO warning 和已审计沿用记录分别取证。
 - Reg 提交版本保留内部状态与平台状态的区别，`Suspend` 映射为 `Cancelled`；多 PIC 邮箱逐个校验，平台文本字段按 512 字符上限重新压缩而非截断。
 
+## 12 月新增稳定信号
+
+- 投资组合 impact 采用最新 impact 回填到项目开始时点的 H1/H2；无开始月份时使用首次进入 tracking 的月份。H1/H2 是项目进入批次，不代表 release 批次。
+- 累积 valid impact 排除 Cancelled/Suspend，WIP 保留 Cancelled/Suspend；差异用于识别预期 impact 未实现。长期汇总用公式关联底表，并按有效排名、正 impact 和状态过滤生成 Top N 与 contribution。
+- 跨市场或 function 比较使用实际对应指标；只有 project count 时写 project mix，已有 impact heatmap 或金额时使用 impact 证据。
+- 政策或工具切换公告分别说明能力下线、任务迁移、资源或额度转移，以及各自负责人、截止时间和验收标准。
+- 用户要求整理现有表格时直接修改指定页面，保留其列结构、简写风格和信息密度；新模板只在明确要求时创建。
+
 ## 6 月已完成 / 活跃主题
 
 - AI Knowledge plan：Knowledge、Echo、Atlas、AI Eco PMO tracker、enterprise knowledge governance、Q2 update。

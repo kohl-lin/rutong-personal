@@ -59,6 +59,15 @@
 - 用户手工修改金额或公式后，重新读取当前 target 再计算 totals；不得复用写回前的缓存数值。
 - 写回后分别 readback 字段、公式和相邻保护范围；遇到 invalid format run 时先修正范围再写。
 
+## Portfolio Impact / H1-H2
+
+- 比较项目组合的半年投入与结果时，把每个项目的最新 impact 回填到其项目开始月份所属的 H1 / H2。用户确认采用最新 impact 反映当前组合，不使用历史 PMO 表在各季度当时记录的 impact。
+- 项目有明确开始月份时按开始月份分组；没有开始月份时，使用首次进入 tracking 的月份。H1 / H2 描述项目进入批次，不能写成 release 批次或上线时间。
+- 累积 impact / valid project 排除 Cancelled / Suspend；WIP impact / project 保留这些项目。两份数字的差异用于解释预期 impact 最终未实现或项目未进入 valid，不把它命名为现金空烧。
+- 汇总要求持续随源表刷新时，用 Google Sheets 公式关联源数据，不复制静态结果。Top N 汇总按有效排名、Impact > 0 和状态过滤生成，并同时给出项目数、Impact 与 contribution ratio。
+- 分别标注 Actual、Estimated 与两者混合的总量；valid 改名只表达状态范围，不会把估算值升级为实际结果。
+- 检查 H1/H2、project count、impact 与 BI effort（person-months）是否来自同一分组口径。显示精度不足时保留小数并修正 label，避免把 8.4 person-months 显示为 8 人。
+
 ## Plan / Decision Boundary
 
 - Roadmap 文案分别表达 ongoing operations、停止新需求、冻结增量维护、锁定 future release commitments 和 migration；计划日期与 TBC 不等于已交付。
@@ -70,6 +79,7 @@
 - 解释 adoption / impact 时写清公式、source value 和 derived value。
 - `/`、`-`、blank 是 placeholder，不要当作 0 或有效分母。
 - 推导型 conversion rate、impact delta 或 coverage ratio 如果缺少源定义，要标注为 inference，不当成 authoritative source metric。
+- 跨市场或跨 function 比较时先确认指标。只有 project count 时写 project mix，不能直接断言 impact 较低；已有按 domain 的实际 impact 数据时，优先使用对应 impact 视图。
 
 ## Delivery Friendly 化
 

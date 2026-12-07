@@ -127,6 +127,12 @@ Rutong 核心协作使用 1 个总入口 skill + 5 个聚焦执行 skill；可�
 - 新增 `rutong-skill-list` 作为个人方法与本地能力的导航；`rutong-ppt-html` 与 `cncb-deck` 的职责拆分为“内容结构”和“品牌呈现”，repo 继续保留模板执行资产。
 - `rutong-working-style` 与 `rutong-ai-pmo` 增加 Reg LLM 路由；`rutong-tactful-comms`、`rutong-script`、`rutong-bi-sql` 没有新增稳定规则。
 
+## 2026-12-07 更新
+
+- `rutong-ai-pmo` 增加投资组合 impact 的 H1/H2 口径：最新 impact 回填项目开始批次，valid 排除 Cancelled/Suspend、WIP 保留，并用公式化 Top N 汇总关联底表。
+- `rutong-ppt-html` 的 AI PMO 页面规则增加 project mix / actual impact 的指标边界；`rutong-tactful-comms` 增加政策与服务切换时三类动作的分拆表达。
+- `rutong-working-style` 补充直接在现有表格上修改并沿用原结构；`rutong-script`、`rutong-bi-sql` 本周没有新增稳定规则。
+
 ## 为什么不做一个大 Skill
 
 一个大 skill 会混在一起：

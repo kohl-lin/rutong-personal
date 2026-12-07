@@ -16,6 +16,7 @@
 - 用户指定 retrieval source、禁用 connector 或关闭 fallback 时，严格沿允许路径取证；允许来源没有权威结果就报告 `evidence insufficient`，不自动扩展来源。
 - 改写已有 follow-up、邮件或 tracker 文案时，保留原 scope、Owner 与 action count；合并或澄清不能自动生成新 deliverable。
 - 处理职业对话或绩效材料时，先读取完整上下文，并把已确认支持、个人估计、口头支持和未来机会分别标记；口头信号不能写成正式承诺。
+- 用户要求整理现有表格或文件时，直接在指定页修改，沿用其列结构、项目风格和简写密度；模板或新版本仅在用户明确要求时创建。
 
 ## 什么时候必须反问
 

@@ -20,6 +20,7 @@
 - 2026-11-02：复核结果与 2026-10-26 一致；公开资源返回 HTTP 200，Google private resources 在未登录请求中返回 HTTP 401，DataSuite、Diana、MLP 与 GitLab 私有入口 HTTP 200 仍只证明入口可达，内容保持 `blocked/unknown`。
 - 2026-11-23：公开资源返回 HTTP 200，Context Infrastructure article 返回 HTTP 403；Google private resources 在未登录请求中返回 HTTP 401。DataSuite、Diana、MLP 与 GitLab 入口可达性仍需在已认证内容会话中复核，相关正文保持 `blocked/unknown`。
 - 2026-11-30：公开资源返回 HTTP 200，Context Infrastructure article 返回 HTTP 403；Google private trackers 在未登录请求中返回 HTTP 401；Reg LLM PMO 平台入口返回 HTTP 200，仅证明入口可达，项目内容与提交状态需在已认证会话中复核。
+- 2026-12-07：公开资源返回 HTTP 200，Context Infrastructure article 返回 HTTP 403；Google private workbooks 在未登录请求中返回 HTTP 401；DataSuite、Diana、MLP、GitLab 与 Reg LLM PMO 入口 HTTP 200 仍只证明可达，正文和当前审批状态需在已认证会话中复核。
 
 ## 培训 Phase 1
 
@@ -48,6 +49,8 @@
 |---|---|---|
 | Reg LLM PMO submission platform | https://ai.extension.shopee.io/ai | 2026-11-25 已在已认证会话检查 Projects Submission、User Guide 与审计页。2026-11-30 未登录探活仅证明入口 HTTP 200；当前项目、审计和审批状态须另行读取。 |
 | CNCB LLM Project Tracker | https://docs.google.com/spreadsheets/d/1-32UjvQ5Fv6OW3yJyNJFl9qZvKQCDu4qraGLYBWsYeQ/edit | 2026-11-25 已同步并回读 11 月 Tracker。月度源表由当月工作簿 History version 定位；Tracker 结构和平台状态在每次执行前复核。 |
+| 2026 CNCB AI PMO monthly source workbook | https://docs.google.com/spreadsheets/d/1MVU5QXD7xfVAUMOtxh27OLekx9oLaILZamMviuA_2MQ/edit | 2026-12-02 已在已认证会话读取并更新项目与 impact。用于月度项目源、Project ID、开始月份和 impact 核验；每次执行重新定位当月工作簿与可见表头。 |
+| AI PMO portfolio impact review workbook | https://docs.google.com/spreadsheets/d/1BGTXql1_MGWNCsPrEo0Nmztg0lE9uV-7xKCsYdrGHOQ/edit | 2026-12-02 已核验 H1/H2、valid/WIP、Top 5 与 contribution 的公式化汇总。作为组合分析模式来源，当前内容仍须在已认证会话中复核。 |
 
 ## 本地资源
 
